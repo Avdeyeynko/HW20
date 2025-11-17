@@ -1,0 +1,36 @@
+
+.page {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+    padding: 20px;
+    background: #fafafa;
+}
+
+
+.title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+
+.text {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #444;
+}
+
+
+.photo-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+.photo {
+    max-width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
